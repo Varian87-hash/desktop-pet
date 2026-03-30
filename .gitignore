@@ -1,0 +1,17 @@
+# Ignore everything in home directory by default
+/*
+
+# Allow project files only
+!mail_assistant_app/
+!fox_cleaner/
+!CLAUDE.md
+!.gitignore
+
+# Ignore sensitive backend files
+mail_assistant_app/server/credentials.json
+mail_assistant_app/server/token.json
+mail_assistant_app/server/user_profile.json
+mail_assistant_app/server/contacts.json
+mail_assistant_app/server/logs/
+mail_assistant_app/server/uploads/
+mail_assistant_app/shortcut_dump.txt
